@@ -187,6 +187,5 @@ Out of **68 actual machine failures**, the model correctly identified **55** and
 **Ahmad Munir**
 Data Analyst & Machine Learning Engineer
 
-- 💻 GitHub: [TufanAnalyst](https://github.com/TufanAnalyst)
 - 🔗 LinkedIn: [ahmad-munir](https://www.linkedin.com/in/ahmad-munir-437430376)
 - 📧 Email: ahmad.munir.data@gmail.com
