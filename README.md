@@ -70,21 +70,27 @@ The objective of this project is to predict machine failures **in advance**, so 
 <h2><a class="anchor" id="project-structure"></a>📁 Project Structure</h2>
 
 ```
-predictive-maintenance-ml/
+Predictive-maintenance/
 │
-├── README.md
-├── requirements.txt
-├── ai4i2020.csv
+├── dashboard/
+│   └── predictive-maintenance-dashboard.pbix
 │
-├── notebooks/
-│   └── predictive_maintenance_analysis.ipynb
+├── data/
+│   └── ai4i2020.csv
 │
-├── models/
+├── images/
+│   ├── dashboard-overview.PNG
+│   ├── evaluation.PNG
+│   └── feature-importance.PNG
+│
+├── model/
 │   └── final_pipeline.joblib
 │
-└── src/
-    ├── train_model.py
-    └── evaluate_model.py
+├── notebooks/
+│   └── predictive_maintenance_system.ipynb
+│
+├── .gitignore
+└── README.md
 ```
 > Adjust folder/file names above to match your actual repo layout.
 
